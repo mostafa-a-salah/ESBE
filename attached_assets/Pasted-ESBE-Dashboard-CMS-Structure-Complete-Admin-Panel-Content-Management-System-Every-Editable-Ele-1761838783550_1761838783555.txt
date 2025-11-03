@@ -1,0 +1,311 @@
+ESBE Dashboard & CMS Structure
+Complete Admin Panel & Content Management System
+Every Editable Element Mapped
+1. Dashboard Sitemap
+The admin dashboard at /dashboard includes all content management and system administration pages.
+1.	Dashboard Home - /dashboard
+Overview: Recent leads, programme stats, quick actions
+2.	Programme Management - /dashboard/programmes
+2.1	All Programmes (list view with filter by Track/Line)
+2.2	Add New Programme - /dashboard/programmes/new
+2.3	Edit Programme - /dashboard/programmes/edit/[id]
+3.	Lines Management - /dashboard/lines
+3.1	Edit Line A: Transformation Leadership
+3.2	Edit Line B: Sustainability Transition
+3.3	Edit Line C: Healthcare & Medical Excellence
+3.4	Edit Line D: Financial Risk Management
+4.	Faculty Management - /dashboard/faculty
+4.1	All Faculty (list view)
+4.2	Add New Faculty - /dashboard/faculty/new
+4.3	Edit Faculty - /dashboard/faculty/edit/[id]
+5.	Cohort/Dates Management - /dashboard/cohorts
+5.1	All Cohorts (list/calendar view)
+5.2	Add New Cohort
+5.3	Edit Cohort
+6.	Insights/Blog Management - /dashboard/insights
+6.1	All Posts (list view)
+6.2	Create New Post - /dashboard/insights/new
+6.3	Edit Post - /dashboard/insights/edit/[id]
+7.	Testimonials Management - /dashboard/testimonials
+7.1	All Testimonials
+7.2	Add/Edit Testimonial
+8.	Lead Management - /dashboard/leads
+8.1	Brochure Leads - /dashboard/leads/brochure
+8.2	Application Leads - /dashboard/leads/applications
+8.3	Contact Inquiries - /dashboard/leads/contact
+8.4	Export Leads (CSV)
+9.	Page Content Management - /dashboard/pages
+9.1	Edit Homepage - /dashboard/pages/homepage
+9.2	Edit About Us - /dashboard/pages/about
+9.3	Edit Contact Page - /dashboard/pages/contact
+9.4	Edit Admissions Page - /dashboard/pages/admissions
+9.5	Edit FAQs
+10.	Media Library - /dashboard/media
+Upload/manage images, PDFs, brochures
+11.	User Management - /dashboard/users
+11.1	All Users (Admin, Marketing, Admissions roles)
+11.2	Add/Edit Users
+12.	Settings - /dashboard/settings
+12.1	Site Settings (site name, logo, social links)
+12.2	SEO Settings (default meta tags)
+12.3	Analytics Settings (GA4 tracking ID)
+ 
+2. Editable Content Map
+Every section that can be edited through the dashboard, organized by page.
+Homepage - Editable Sections
+Section	Editable Fields
+Hero Section	• Headline (text)
+• Subheadline (text)
+• Hero background image (upload)
+• CTA button 1 text & link
+• CTA button 2 text & link
+Three Pathways	• Section title (text)
+• Card 1: Title, description, icon/image, CTA text
+• Card 2: Title, description, icon/image, CTA text
+• Card 3: Title, description, icon/image, CTA text
+Why Choose ESBE	• Section title (text)
+• Value card 1: Icon, title, description
+• Value card 2: Icon, title, description
+• Value card 3: Icon, title, description
+• Value card 4: Icon, title, description
+Testimonials	• Select testimonials to display (from Testimonials Management)
+• Number of testimonials to show
+Insights	• Section title (text)
+• Select featured posts (from Blog Management)
+• Number of posts to display
+Final CTA Strip	• Headline (text)
+• Subheadline (text)
+• Background image (upload)
+• CTA button 1 text & link
+• CTA button 2 text & link
+ 
+Programme Detail Page - Editable Fields
+All fields below are editable when creating/editing a programme in /dashboard/programmes
+Field Group	Fields
+Basic Info	• Programme Title (text)
+• URL Slug (auto-generated from title, editable)
+• Track (dropdown: Executive/Microcredentials/Corporate)
+• Line (dropdown: A/B/C/D, if Executive)
+• Visible/Published (toggle)
+Hero & Images	• Hero Image (upload, recommend 1920x1080px)
+• Card Thumbnail (upload, for programme cards)
+• Gallery Images (multiple upload, optional)
+Summary	• Short Summary (text, 2-3 sentences for cards)
+• Overview (rich text editor, 2-3 paragraphs)
+Quick Facts	• Duration (text, e.g. '12 weeks')
+• Format (dropdown: Online/Hybrid/On-campus)
+• Locations (multi-select: Dubai, Cairo, Remote, etc.)
+• Tuition (number, USD)
+• Language (text)
+• Credential (text, e.g. 'UK CPD Certified')
+Target Audience	• Who Should Attend (repeater: add/remove items)
+  Each item: Text (e.g. 'CFOs', 'Sustainability Officers')
+Learning Outcomes	• Outcomes (repeater: add/remove)
+  Each outcome: Text
+Curriculum	• Modules (repeater: add/remove/reorder)
+  Each module:
+    - Title (text)
+    - Description (rich text)
+    - Duration (text, optional)
+Faculty	• Select Faculty (multi-select from Faculty Management)
+Dates & Cohorts	• Upcoming Cohorts (multi-select from Cohort Management)
+• Display format (table/list)
+Fees & Funding	• Fees Notes (rich text, payment plans, scholarships)
+Admissions	• Requirements (repeater: add/remove)
+• Application Steps (repeater: add/remove/reorder)
+Testimonials	• Select Testimonials (multi-select from Testimonials Mgmt)
+FAQs	• Programme FAQs (repeater: add/remove)
+  Each FAQ:
+    - Question (text)
+    - Answer (rich text)
+Brochure	• Brochure PDF (file upload)
+• Brochure available (toggle on/off)
+Tags & SEO	• Tags (multi-select: Leadership, ESG, Finance, etc.)
+• Meta Title (text, auto-filled, editable)
+• Meta Description (text)
+• OG Image (upload, defaults to hero image)
+ 
+Line Page - Editable Fields
+Edited in /dashboard/lines
+Field	Details
+Line Name	Text (fixed: Transformation Leadership, etc.)
+Hero Image	Upload
+Tagline	Text (e.g., 'Empowering Visionaries, Delivering Impact')
+Description	Rich text (2-3 paragraphs about the Line)
+Focus Areas	Text
+Target Audience	Text
+Featured Testimonial	Select from Testimonials Management
+ 
+About Us Page - Editable Fields
+Section	Editable Fields
+Our Story	• Hero image (upload)
+• Story content (rich text editor)
+• Timeline/milestones (repeater: year, title, description)
+Vision & Mission	• Vision statement (text)
+• Mission statement (text)
+• Corporate philosophy (rich text)
+Values & Culture	• Core values (repeater: value name, description, icon)
+• Culture description (rich text)
+Accreditations	• Accreditation logos (multiple image upload)
+• Description text (rich text)
+Leadership Team	• Team members (repeater: photo, name, title, bio)
+ 
+Faculty Management - Fields
+Field	Details
+Name	Text (Dr. Name Format)
+Headshot	Upload (professional photo, square crop recommended)
+Title/Position	Text (e.g., 'Professor of Economics')
+Short Bio	Text (2-3 sentences for programme pages)
+Full Bio	Rich text (full biography for faculty page)
+Expertise Areas	Multi-select tags (Leadership, ESG, Finance, etc.)
+LinkedIn URL	URL (optional)
+Active	Toggle (show/hide on site)
+ 
+Cohort/Dates Management - Fields
+Field	Details
+Programme	Dropdown (select programme)
+Start Date	Date picker
+End Date	Date picker
+Mode	Dropdown (Online/Hybrid/On-campus)
+City/Location	Dropdown (Dubai, Cairo, Remote, etc.)
+Application Deadline	Date picker
+Seats Available	Number (optional, for display)
+Status	Dropdown (Upcoming/In Progress/Completed)
+ 
+Blog/Insights Management - Fields
+Field	Details
+Title	Text
+URL Slug	Text (auto-generated, editable)
+Featured Image	Upload (1200x630px recommended)
+Excerpt	Text (2-3 sentences for cards/previews)
+Body Content	Rich text editor (full article content)
+Author	Dropdown (select from Faculty or custom author name)
+Publish Date	Date picker
+Tags	Multi-select (Leadership, Sustainability, ESG, etc.)
+Related Programmes	Multi-select (link to relevant programmes)
+Featured	Toggle (show on homepage)
+Status	Dropdown (Draft/Published/Scheduled)
+ 
+Testimonials Management - Fields
+Field	Details
+Name	Text
+Photo	Upload (optional, headshot)
+Title/Role	Text (e.g., 'CFO')
+Company	Text
+Quote	Text (2-4 sentences)
+Programme	Dropdown (which programme they completed)
+Active	Toggle (show/hide)
+ 
+3. Forms & Modals
+Brochure Download Form (Modal)
+Trigger: 'Download Brochure' button on programme pages
+Fields:
+•	Name (text, required)
+•	Work Email (email, required, validation)
+•	Phone (tel, required, international format)
+•	Current Role/Title (text, required)
+•	Company (text, required)
+•	Consent (checkbox, required): 'I agree to receive communications from ESBE'
+Action: On submit → Save lead to database → Trigger PDF download → Close modal
+Admissions Application Form
+Location: /admissions page, also embedded on programme pages
+Fields:
+•	Full Name (text, required)
+•	Email (email, required)
+•	Phone (tel, required)
+•	Programme (dropdown, required - all 49 programmes listed)
+•	Current Role/Title (text)
+•	Company (text)
+•	Years of Experience (number)
+•	Upload CV/Resume (file upload, PDF/DOCX, max 5MB, optional)
+•	Message/Questions (textarea, optional)
+Action: On submit → Save to database → Send confirmation email → Redirect to thank you page
+Contact/General Inquiry Form
+Location: /contact page
+Fields:
+•	Name (text, required)
+•	Email (email, required)
+•	Phone (tel, optional)
+•	Inquiry Type (dropdown: General / Programme Enquiry / Corporate Training / Partnership)
+•	Message (textarea, required)
+Action: On submit → Save to database → Send to ESBE team → Show success message
+Corporate Inquiry Form
+Location: /programmes/corporate-development page
+Fields:
+•	Company Name (text, required)
+•	Contact Person Name (text, required)
+•	Email (email, required)
+•	Phone (tel, required)
+•	Industry/Sector (text)
+•	Number of Employees (dropdown range)
+•	Training Needs (textarea, required)
+Action: On submit → Save as corporate lead → Notify sales team → Send acknowledgment email
+ 
+4. Global Components
+Header - Editable via Dashboard
+Managed in /dashboard/settings/header
+•	Logo (upload, SVG recommended)
+•	Primary navigation items (text + URL, sortable, max 7 items)
+•	CTA button text & link
+•	Mega-menu toggle (on/off)
+Footer - Editable via Dashboard
+Managed in /dashboard/settings/footer
+•	Logo (upload)
+•	Tagline/description (text)
+•	Column 1-6 (repeater: column title, links with text + URL)
+•	Social media links (Facebook, LinkedIn, Twitter, Instagram URLs)
+•	Contact info (email, phone)
+•	Copyright text (auto-year + custom text)
+Other Global Elements
+•	Cookie Banner: Manage text and privacy policy link in /dashboard/settings
+•	Sticky CTAs: Customize text/links for Apply, Download Brochure, Speak to Advisor buttons
+ 
+5. Media Library & Image Management
+Media Library Location
+/dashboard/media
+Features
+•	Upload images (drag & drop, multi-upload)
+•	Upload PDFs (brochures, documents)
+•	Grid view with thumbnails
+•	Search/filter by filename, type, date
+•	Edit metadata: Filename, Alt text, Caption
+•	Copy URL to clipboard
+•	Delete media (with confirmation)
+•	Organize in folders (optional)
+Image Upload Specifications
+Image Type	Recommended Size	Max File Size
+Hero Images	1920x1080px	5 MB
+Programme Thumbnails	800x600px	2 MB
+Faculty Headshots	400x400px (square)	1 MB
+Blog Featured Images	1200x630px	3 MB
+Logos/Icons	SVG or 200x200px PNG	500 KB
+Supported Formats:
+•	Images: JPG, PNG, WebP, SVG, GIF
+•	Documents: PDF, DOCX
+Auto-Optimization:
+•	System auto-generates multiple sizes (thumbnail, medium, large)
+•	Converts to WebP for web delivery
+•	Lazy loading enabled
+ 
+6. User Roles & Permissions
+Feature	Admin	Marketing	Admissions
+Manage Programmes	✓	✓	View only
+Manage Faculty	✓	✓	—
+Manage Cohorts	✓	✓	✓
+Manage Blog/Insights	✓	✓	—
+View Leads (All)	✓	✓	✓
+Export Leads	✓	✓	✓
+Edit Pages	✓	✓	—
+Media Library	✓	✓	—
+User Management	✓	—	—
+Site Settings	✓	—	—
+ 
+Summary
+This document provides the complete CMS and dashboard structure for ESBE. Developers now have:
+•	Complete dashboard sitemap (all admin pages)
+•	Every editable field for every page type
+•	All form fields and validation requirements
+•	Global components (header, footer) editing structure
+•	Media library specifications and image guidelines
+•	User roles and permissions matrix
+Ready for Development

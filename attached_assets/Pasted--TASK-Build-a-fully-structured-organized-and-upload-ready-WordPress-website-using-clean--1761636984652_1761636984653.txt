@@ -1,0 +1,155 @@
+🎯 TASK:  
+Build a fully structured, organized, and upload-ready **WordPress website** using clean code and Elementor-ready or native Gutenberg layout.
+
+This is for an **elite business school**, and the final website must be:
+
+- ✅ Fully responsive  
+- ✅ Built with Elementor or clean Gutenberg blocks  
+- ✅ Packaged as a ZIP theme folder for WordPress  
+- ✅ Organized by page template files  
+- ✅ Filled with dummy content (to be replaced later)  
+- ✅ Using placeholder images and text
+
+---
+
+🏛 CONTEXT:
+
+- CEO of a **business school** targeting middle managers, C-level, and board members  
+- Prestige, trust, and elite aesthetic is critical  
+- Website structure is already planned  
+- Hosting and domain are ready  
+- No e-commerce or login system needed  
+- Brochure form → after form submission → starts PDF download  
+- All real content will be added later (use lorem ipsum and placeholders)
+
+---
+
+📄 PAGE STRUCTURE:
+
+Build the following pages as clean Elementor templates or native PHP page templates:
+
+1. `Home`
+   - Hero with CTA
+   - Track overview
+   - Testimonials
+   - Apply Now button
+   - Dummy content & sections
+
+2. `Programmes`
+   - 3 main tracks:
+     - Track 1: 4 lines → each line = page or section
+     - Track 2: Microcredentials (list)
+     - Track 3: Corporate Journey (visual or steps)
+   - Each program → download brochure button → triggers form
+   - Form (name, email, title, company) → then PDF download
+
+3. `About Us`
+   - Vision, mission, leadership sections (dummy text)
+
+4. `Contact`
+   - Form: name, email, phone, message
+   - Placeholder map, dummy address
+
+5. `Admissions / Apply Now`
+   - Application form
+   - Program dropdown
+   - Dummy logic
+
+6. `FAQs`
+   - Accordion UI with dummy entries
+
+7. `Blog`
+   - Blog home template
+   - Single blog post template (dummy text)
+
+---
+
+🧩 DASHBOARD LOGIC:
+
+Add a **custom post type: “Programs”**  
+- Each program entry includes:
+  - Program name
+  - PDF brochure link (paste URL)
+  - Track & line selector (taxonomy)
+- Frontend shows download form → triggers download on submission
+
+---
+
+🎨 DESIGN GUIDELINES:
+
+- Use color palette:
+  - Navy Blue `#202b60`
+  - Powder Blue `#4c5a89`
+  - Soft Green `#b6cf7b`
+  - Evergreen `#4d7134`
+  - Beige `#f4f2dc`
+
+- Fonts: Use system fonts similar to Avenir, Helvetica Neue, Cocogoose (Google-safe)
+- Layout: Clean, luxury, LBS/Nexford inspired
+
+---
+
+🌍 MULTILINGUAL:
+
+- Primary language: English  
+- Include placeholder setup for TranslatePress or WPML  
+- Add flag toggle (EN/AR) in menu  
+- Simulate RTL CSS classes for Arabic
+
+---
+
+📦 FILE STRUCTURE:
+
+Output as a fully organized WordPress theme:
+
+/my-school-theme/
+/templates/
+home.php
+programmes.php
+blog.php
+contact.php
+about.php
+apply.php
+faq.php
+/assets/
+/css/styles.css
+/js/app.js
+/img/ (placeholder images)
+/pdf/ (sample brochures)
+functions.php
+style.css
+header.php
+footer.php
+page.php
+single.php
+archive.php
+index.php
+
+yaml
+Copy code
+
+---
+
+🔧 PLUGINS & SEO SETUP:
+
+- Form: WPForms or Contact Form 7  
+- SEO: Yoast SEO or RankMath  
+- Analytics: Google Analytics + GTM placeholder script  
+- Language: TranslatePress or WPML-ready setup  
+
+---
+
+✅ FINAL GOAL:
+
+Deliver a clean, premium-quality, dummy-filled, Elementor-compatible theme folder (zipped), that the CEO can:
+
+- Upload via WordPress dashboard  
+- Add content and images easily  
+- Have forms and structure working immediately  
+
+---
+
+📣 IMPORTANT
+
+"Think like a senior WordPress engineer building for board-level executives. Every section must feel elite, organized, and editable. This project is high-visibility — treat it like a flagship launch."
+T

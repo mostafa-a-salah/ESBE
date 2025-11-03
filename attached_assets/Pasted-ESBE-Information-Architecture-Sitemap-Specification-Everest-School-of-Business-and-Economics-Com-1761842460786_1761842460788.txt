@@ -1,0 +1,669 @@
+ESBE Information Architecture & Sitemap Specification
+Everest School of Business and Economics
+Complete Website Structure & Content Model
+Version 1.0 | October 2025
+ 
+Executive Summary
+This document defines the complete Information Architecture (IA) for Everest School of Business and Economics (ESBE), a UK-accredited business school targeting middle managers to C-level executives and board members across the MENA region. The IA is designed to mirror the quality and depth of London Business School and Nexford University while reflecting ESBE's unique three-pathway learning model.
+Key Highlights:
+•	49 individual programmes across three learning tracks
+•	4 specialized Lines under Executive Education
+•	Elite-level programme detail pages (LBS-quality depth)
+•	Brochure-gated lead generation system
+•	Marketing & admissions dashboard with UTM tracking
+•	English-first with Arabic localization readiness (RTL)
+ 
+1. Master Sitemap
+1.1 Site Structure Overview
+The ESBE sitemap follows a three-tier hierarchy optimized for executive decision-makers. All URL slugs are SEO-friendly, descriptive, and maintain consistency across the site.
+Primary Navigation Pages
+Page	URL Slug	Nav Placement
+Home	/	Primary
+Programmes	/programmes	Primary
+Insights (Blog)	/insights	Primary
+About Us	/about	Primary
+Contact	/contact	Primary
+FAQs	/faqs	Footer
+Admissions	/admissions	Primary CTA
+ 
+1.2 Complete URL Hierarchy
+Track 1: UK Senior Executive Education
+Base URL: /programmes/executive-education
+Line A: Transformation Leadership
+Line Page: /programmes/executive-education/transformation-leadership
+Programmes (6):
+•	/programmes/executive-education/transformation-leadership/certified-digital-transformation-strategist
+•	/programmes/executive-education/transformation-leadership/certified-financial-fluency-officer
+•	/programmes/executive-education/transformation-leadership/certified-fintech-mastery-for-inclusion
+•	/programmes/executive-education/transformation-leadership/certified-investment-engineering-officer
+•	/programmes/executive-education/transformation-leadership/certified-leadership-resilience-sustainability
+•	/programmes/executive-education/transformation-leadership/certified-organisational-psychology
+Line B: Sustainability Transition
+Line Page: /programmes/executive-education/sustainability-transition
+Programmes (15):
+•	/programmes/executive-education/sustainability-transition/certified-sustainable-development-specialist
+•	/programmes/executive-education/sustainability-transition/certified-sdgs-leadership-strategist
+•	/programmes/executive-education/sustainability-transition/certified-behavioural-macroeconomic-sustainability
+•	/programmes/executive-education/sustainability-transition/certified-esg-sustainable-banking-specialist
+•	/programmes/executive-education/sustainability-transition/certified-esg-sustainable-banking-professional-operations
+•	/programmes/executive-education/sustainability-transition/certified-esg-sustainable-banking-professional-smes
+•	/programmes/executive-education/sustainability-transition/certified-esg-sustainable-banking-professional-risk
+•	/programmes/executive-education/sustainability-transition/certified-esg-sustainable-banking-officer
+•	/programmes/executive-education/sustainability-transition/certified-healthcare-sustainability-expert
+•	/programmes/executive-education/sustainability-transition/certified-energy-sustainability-consultant
+•	/programmes/executive-education/sustainability-transition/certified-sustainable-construction-real-estate
+•	/programmes/executive-education/sustainability-transition/certified-coso-esg-compliance-officer
+•	/programmes/executive-education/sustainability-transition/certified-islamic-finance-sustainability-strategist
+•	/programmes/executive-education/sustainability-transition/certified-energy-mining-chief-sustainability-officer
+•	/programmes/executive-education/sustainability-transition/certified-financial-chief-sustainability-officer
+ 
+Line C: Healthcare & Medical Excellence
+Line Page: /programmes/executive-education/healthcare-medical-excellence
+Programmes (10):
+•	/programmes/executive-education/healthcare-medical-excellence/certified-digital-transformation-strategist-healthcare
+•	/programmes/executive-education/healthcare-medical-excellence/certified-healthcare-excellence-expert
+•	/programmes/executive-education/healthcare-medical-excellence/certified-disaster-emergency-management
+•	/programmes/executive-education/healthcare-medical-excellence/certified-integrative-nursing-professional
+•	/programmes/executive-education/healthcare-medical-excellence/certified-pharmacy-management-executive
+•	/programmes/executive-education/healthcare-medical-excellence/certified-healthcare-sustainability-expert
+•	/programmes/executive-education/healthcare-medical-excellence/certified-sustainable-public-health-expert
+•	/programmes/executive-education/healthcare-medical-excellence/certified-healthcare-risk-management
+•	/programmes/executive-education/healthcare-medical-excellence/certified-financial-officer-healthcare
+•	/programmes/executive-education/healthcare-medical-excellence/certified-nursing-care-plan-specialist
+Line D: Financial Risk Management
+Line Page: /programmes/executive-education/financial-risk-management
+Programmes (7):
+•	/programmes/executive-education/financial-risk-management/certified-risk-management-financial-markets
+•	/programmes/executive-education/financial-risk-management/certified-banking-risk-management
+•	/programmes/executive-education/financial-risk-management/certified-fintech-risk-management
+•	/programmes/executive-education/financial-risk-management/certified-credit-risk-management-officer
+•	/programmes/executive-education/financial-risk-management/certified-investment-risk-management-officer
+•	/programmes/executive-education/financial-risk-management/certified-islamic-finance-risk-management
+•	/programmes/executive-education/financial-risk-management/certified-insurance-risk-manager
+ 
+Track 2: UK Micro-Credentials
+Base URL: /programmes/micro-credentials
+Programmes (9):
+•	/programmes/micro-credentials/certified-esg-sustainable-investment-specialist
+•	/programmes/micro-credentials/certified-ai-powered-business-decision-making
+•	/programmes/micro-credentials/certified-fintech-regulatory-digital-payments
+•	/programmes/micro-credentials/certified-digital-healthcare-telemedicine-innovation
+•	/programmes/micro-credentials/certified-renewable-energy-project-finance
+•	/programmes/micro-credentials/certified-climate-risk-management-financial-institutions
+•	/programmes/micro-credentials/certified-blockchain-supply-chain-transparency
+•	/programmes/micro-credentials/certified-circular-economy-waste-management-innovation
+•	/programmes/micro-credentials/certified-cybersecurity-critical-infrastructure
+Track 3: Corporate Development Programmes
+Base URL: /programmes/corporate-development
+This is a journey page (not individual programme listings) with corporate inquiry CTA.
+ 
+1.3 Secondary & Support Pages
+Page	URL Slug	Nav Placement
+Our Story	/about/our-story	Footer
+Faculty	/about/faculty	Footer
+Accreditations	/about/accreditations	Footer
+Alumni	/alumni	Secondary Nav
+Corporate Partners	/corporate-partners	Secondary Nav
+Privacy Policy	/legal/privacy-policy	Footer
+Terms & Conditions	/legal/terms-conditions	Footer
+Cookie Policy	/legal/cookie-policy	Footer
+ 
+2. Navigation Model
+2.1 Primary Navigation
+Maximum 7 items in the primary navigation for executive clarity. Programmes has a mega-menu dropdown showing all three tracks.
+•	Home
+•	Programmes (Mega-menu with 3 pathways)
+•	Insights
+•	About Us
+•	Contact
+•	Admissions (CTA button - highlighted)
+Programmes Mega-Menu Structure
+Three-column layout showing all learning pathways:
+Track 1	Track 2	Track 3
+UK Senior Executive Education
+Four specialized Lines:
+• Transformation Leadership
+• Sustainability Transition
+• Healthcare & Medical Excellence
+• Financial Risk Management	UK Micro-Credentials
+9 agile programmes for rapid upskilling in emerging sectors	Corporate Development
+Custom solutions tailored to organizational needs
+ 
+2.2 Secondary Navigation
+Positioned below primary nav or in utility area for specific audiences:
+•	Alumni
+•	Corporate Partners
+•	For Recruiters
+2.3 Footer Navigation
+Six-column footer with grouped links:
+About	Programmes	Corporate	Admissions	Resources	Legal
+Our Story
+Faculty
+Accreditations
+Contact	Executive Education
+Micro-Credentials
+Corporate Development	Corporate Partners
+Custom Training
+For Recruiters	Apply Now
+Tuition & Fees
+FAQs	Insights
+Alumni
+Downloads	Privacy Policy
+Terms & Conditions
+Cookie Policy
+ 
+3. Page Briefs
+Each page type serves a specific purpose in the conversion funnel. Below are comprehensive briefs for every major page template.
+3.1 Home Page
+Purpose: Primary entry point showcasing ESBE's elite positioning and three learning pathways.
+Target Actions:
+•	Explore learning pathways (Executive Education, Micro-Credentials, Corporate)
+•	Apply Now or Speak to Advisor
+•	Read latest Insights/thought leadership
+Key Sections:
+•	Hero with elite messaging + dual CTAs
+•	Three Learning Pathways (cards linking to track pages)
+•	Why Choose ESBE (value propositions)
+•	Featured Insights/Thought Leadership (LBS-inspired)
+•	Testimonials carousel
+•	Final CTA strip
+Primary CTAs: Apply Now | Speak to Advisor
+Secondary CTAs: Explore Programmes | Read Insights
+3.2 Programmes Hub Page
+Purpose: Central navigation point for all three learning tracks with clear pathway differentiation.
+Target Actions:
+•	Select appropriate learning track (Executive/Micro-Credentials/Corporate)
+•	Navigate to specific Line or programme
+Key Sections:
+•	Hero with overview messaging
+•	Three prominent track cards (Executive Education shows 4 Lines beneath)
+•	Comparison table: Who each track is for
+Primary CTAs: Explore Track | Contact Advisor
+3.3 Line Page (Executive Education)
+Purpose: Showcase all programmes within a specific Line (e.g., Transformation Leadership).
+Target Actions:
+•	Browse programme cards within the Line
+•	Click into individual programme details
+•	Download brochure or apply
+Key Sections:
+•	Hero with Line tagline and focus areas
+•	Programme cards grid (filterable by topic/credential)
+•	Who Should Consider This Line
+•	Testimonial/success story
+Primary CTAs: View Programme | Apply Now
+ 
+3.4 Programme Detail Page
+Purpose: Comprehensive programme information (LBS-level depth) to convert executives into applicants.
+Target Actions:
+•	Download brochure (gated form)
+•	Apply Now
+•	Speak to Advisor
+•	Explore related programmes
+Key Sections (Full Template):
+•	Hero with programme name + sticky CTAs (Apply, Download Brochure, Speak to Advisor)
+•	Quick Facts (Duration, Format, Location, Dates, Fees, Language, Credential)
+•	Overview (executive summary)
+•	Who Should Attend
+•	Learning Outcomes
+•	Curriculum/Modules (detailed breakdown)
+•	Faculty (with bio snippets)
+•	Dates & Locations (table with cohorts)
+•	Fees & Funding options
+•	Admissions/Eligibility requirements
+•	Impact/Testimonials
+•	FAQs
+•	Related Programmes
+Primary CTAs: Download Brochure (gated) | Apply Now | Speak to Advisor
+3.5 Micro-Credentials Hub
+Purpose: Present agile, rapid-upskilling programmes for mid-career professionals.
+Target Actions:
+•	Browse micro-credential programmes
+•	Click into programme details
+•	Apply or download brochure
+Key Sections:
+•	Hero: 'Skill Up, Stand Out' messaging
+•	Benefits of Micro-Credentials (agile, adaptive, MENA-focused)
+•	Programme cards grid (9 programmes)
+•	Comparison: Micro vs Executive Education
+Primary CTAs: View Programme | Apply
+3.6 Corporate Development Page
+Purpose: Journey page explaining custom corporate training process and CTA for corporate inquiry.
+Target Actions:
+•	Submit corporate inquiry form
+•	Download corporate brochure
+Key Sections:
+•	Hero: 'Build Your Edge' positioning
+•	Why Choose Custom Training
+•	Process timeline (5 steps: Assessment → Design → Delivery → Measurement → Partnership)
+•	Case studies/client logos
+•	Results & ROI
+Primary CTA: Request Corporate Consultation
+ 
+3.7 Insights/Blog Page
+Purpose: Thought leadership hub (LBS 'Think' inspired) showcasing expertise in sustainability, governance, and MENA transformation.
+Target Actions:
+•	Read articles
+•	Filter by topic/tag
+•	Subscribe to newsletter
+Key Sections:
+•	Hero with featured article
+•	Article grid (filterable by topic)
+•	Newsletter signup
+Primary CTA: Read Article | Explore Programmes
+3.8 About Us Page
+Purpose: Establish credibility, mission, and ESBE's unique positioning for MENA transformation.
+Target Actions:
+•	Understand ESBE's mission and values
+•	Explore faculty
+•	View accreditations
+Key Sections:
+•	Our Story (origin from Everest Consulting)
+•	Vision & Mission
+•	Values & Culture
+•	Accreditations (UK CPD, UKRLP, AACSB, ACTD, BAC)
+•	Faculty highlights
+Primary CTA: Explore Programmes | Contact Us
+3.9 Contact Page
+Purpose: Enable inquiries and advisor consultations.
+Target Actions:
+•	Submit contact form
+•	Book advisor call
+Key Sections:
+•	Contact form (Name, Email, Phone, Enquiry Type, Message)
+•	Contact details (email, phone)
+•	Office locations (if applicable)
+Primary CTA: Send Message | Book Call
+3.10 FAQs Page
+Purpose: Address common questions about admissions, programmes, fees, and logistics.
+Target Actions:
+•	Find answers to questions
+•	Contact support if not answered
+Key Sections:
+•	Accordion-style FAQ groups (Admissions, Programmes, Fees, Logistics)
+•	Search functionality
+Primary CTA: Contact Us (if question not answered)
+3.11 Admissions Page
+Purpose: Clear, Nexford-inspired application process and requirements.
+Target Actions:
+•	Submit application
+•	Download application guide
+Key Sections:
+•	Eligibility requirements
+•	Application steps (timeline)
+•	Required documents
+•	Application form (or link to form)
+•	Admissions FAQs
+Primary CTA: Apply Now
+ 
+4. Programmes Information Architecture
+4.1 Three Learning Pathways Overview
+Track	Target Audience	Structure	Count
+UK Senior Executive Education	C-suite, policymakers, board members	4 Lines (A-D)	38
+UK Micro-Credentials	Early to mid-career professionals	Single category	9
+Corporate Development	Organizations seeking custom training	Journey page	N/A
+ 
+4.2 Programme Detail Template (LBS-Level Depth)
+This template applies to ALL individual programme pages (Executive Education + Micro-Credentials). Each section must be present for elite-level positioning.
+Template Structure
+1. Hero Section
+•	Programme title + credential badge
+•	Hero image (aspirational/professional)
+•	Sticky CTA bar: [Apply Now] [Download Brochure] [Speak to Advisor]
+2. Quick Facts Sidebar
+•	Duration: e.g., 12 weeks
+•	Format: Online / Hybrid / On-campus
+•	Location: Dubai, Cairo, Remote
+•	Next Cohort: Start date
+•	Tuition: USD X,XXX
+•	Language: English (Arabic subtitles available)
+•	Credential: UK CPD Certified
+3. Overview
+Executive summary (2-3 paragraphs) of the programme's strategic value and transformational impact for MENA leaders.
+4. Who Should Attend
+•	List of target roles (e.g., CFOs, Sustainability Officers, Healthcare Directors)
+•	Industry sectors relevant to the programme
+5. Learning Outcomes
+Bullet list of 5-8 measurable outcomes participants will achieve.
+6. Curriculum/Modules
+Detailed module breakdown:
+•	Module 1: [Title] - Description
+•	Module 2: [Title] - Description
+•	... (all modules listed)
+7. Faculty
+Faculty profiles with headshots, names, titles, and 2-3 sentence bios.
+8. Dates & Locations Table
+Table showing:
+•	Cohort Start Date | End Date | Mode | City | Application Deadline
+9. Fees & Funding
+Tuition breakdown, payment plans, scholarships (if applicable).
+10. Admissions/Eligibility
+Requirements (degree, work experience, language proficiency) and application steps.
+11. Impact/Testimonials
+2-3 testimonial cards from alumni with names, titles, companies, and quotes.
+12. Programme FAQs
+Accordion-style FAQs specific to this programme.
+13. Related Programmes
+Cards showing 3-4 related programmes within same Line or Track.
+14. SEO & Schema
+Meta title, description, Open Graph tags, and Schema.org EducationalOccupationalProgram markup.
+ 
+5. Content Types, Fields & Taxonomy (Data Dictionary)
+5.1 Content Type: Programme
+The core content type representing each learning programme.
+Field Name	Type	Description/Example
+title	String	Programme name (e.g., 'Certified Digital Transformation Strategist')
+slug	String	URL-safe identifier (e.g., 'certified-digital-transformation-strategist')
+track	Enum	'Executive' | 'Microcredentials' | 'Corporate'
+line	Enum	'TransformationLeadership' | 'SustainabilityTransition' | 'HealthcareMedicalExcellence' | 'FinancialRiskManagement' | null (if not Executive track)
+shortSummary	Text	2-3 sentence summary for card display
+overview	Rich Text	Full executive summary (2-3 paragraphs)
+heroImage	Image	Main programme image (min 1920x1080px)
+duration	String	e.g., '12 weeks', '6 months'
+format	Enum	'Online' | 'Hybrid' | 'On-campus'
+locations	Array	['Dubai', 'Cairo', 'Remote']
+tuition	Number	Tuition fee in USD (e.g., 12500)
+language	String	'English (Arabic subtitles available)'
+credential	String	e.g., 'UK CPD Certified Certificate'
+outcomes	Array	Array of learning outcome strings
+modules	Array	Array of objects: {title, description, duration}
+whoShouldAttend	Array	Array of target role/sector strings
+faculty	Array	Array of Faculty IDs (relationship)
+upcomingCohorts	Array	Array of Cohort IDs (relationship)
+feesNotes	Rich Text	Payment plans, scholarships, funding notes
+admissionsRequirements	Array	Array of requirement strings
+applicationSteps	Array	Array of step strings
+testimonials	Array	Array of Testimonial IDs (relationship)
+faqs	Array	Array of objects: {question, answer}
+relatedTags	Array	Array of topic tags: ['Leadership', 'ESG', 'Fintech']
+brochureUrl	String (URL)	PDF URL for brochure download
+visible	Boolean	Published status (true/false)
+ 
+5.2 Additional Content Types
+Faculty
+Fields: name, slug, title, bio (Rich Text), image, linkedProgrammes (Array)
+Cohort (Dates)
+Fields: programmeId, startDate, endDate, mode (Online/Hybrid/On-campus), city, applicationDeadline, seatsAvailable
+Testimonial
+Fields: name, title, company, quote (Text), image, programmeId
+Post (Insight/Blog)
+Fields: title, slug, featuredImage, excerpt, body (Rich Text), author, publishDate, tags (Array), relatedProgrammes (Array)
+BrochureLead
+Fields: See section 6 (Forms & Lead Flow)
+5.3 Taxonomies
+Track Taxonomy
+•	Executive
+•	Microcredentials
+•	Corporate
+Line Taxonomy (Executive Track Only)
+•	TransformationLeadership
+•	SustainabilityTransition
+•	HealthcareMedicalExcellence
+•	FinancialRiskManagement
+Topic/Tag Taxonomy
+•	Leadership
+•	Sustainability
+•	ESG
+•	Finance
+•	Healthcare
+•	Risk Management
+•	Digital Transformation
+•	Fintech
+•	Circular Economy
+•	AI & Technology
+ 
+6. Forms & Lead Flow
+6.1 Brochure Download Form (Gated)
+Triggered when user clicks 'Download Brochure' on any programme page. Modal form captures lead and triggers PDF download.
+Form Fields:
+•	Name (required)
+•	Work Email (required, validation)
+•	Phone (required, international format)
+•	Current Role/Title (required)
+•	Company (required)
+•	Consent checkbox (required): 'I agree to receive communications from ESBE'
+Lead Storage (BrochureLead Content Type):
+Field	Type	Description
+programmeId	String	Associated programme ID
+timestamp	DateTime	Lead capture time (auto-generated)
+name	String	Full name
+email	Email	Work email
+phone	String	Phone number
+role	String	Current role/title
+company	String	Company name
+utm_source	String	Campaign source (auto-captured)
+utm_medium	String	Campaign medium
+utm_campaign	String	Campaign name
+referrer	String	HTTP referrer (auto-captured)
+consent	Boolean	Marketing consent (true/false)
+6.2 Admissions Application Form
+Primary conversion form on Admissions page and programme detail pages.
+Form Fields:
+•	Full Name (required)
+•	Email (required)
+•	Phone (required)
+•	Programme Selector (dropdown - all programmes)
+•	Current Role/Title
+•	Company
+•	Years of Experience
+•	Document Upload (optional): CV/Resume
+•	Message/Questions (optional)
+6.3 Contact/General Inquiry Form
+General inquiries on Contact page.
+Form Fields:
+•	Name (required)
+•	Email (required)
+•	Phone
+•	Inquiry Type (dropdown): General / Programme Enquiry / Corporate Training / Partnership
+•	Message (required)
+6.4 Lead Export & Dashboard
+Marketing & Admissions dashboard enables lead management and CSV export with filters.
+Export Filters:
+•	Date range (from/to)
+•	Programme filter (dropdown)
+•	UTM source/medium/campaign
+•	Lead type (Brochure / Application / Contact)
+CSV Export Columns:
+All lead fields + UTM parameters + timestamp + programmeTitle + leadType
+ 
+7. SEO & Schema Plan
+7.1 Meta Title & Description Patterns
+Page Type	Title Pattern	Description Pattern
+Home	ESBE | UK Executive Education for MENA Leaders	Everest School of Business & Economics: UK-accredited executive education, micro-credentials & corporate training for MENA's sustainable transformation.
+Programme	[Programme Name] | ESBE	[Duration] UK CPD certified [Programme Name] for [target audience]. [Key benefit]. Apply now.
+Line Page	[Line Name] Programmes | Executive Education | ESBE	UK Executive Education in [Line focus]. [X programmes] for MENA [target roles]. UK CPD certified.
+Insights	Insights | Thought Leadership on MENA Transformation | ESBE	Expert insights on sustainability, ESG, digital transformation, and MENA economic leadership from ESBE.
+Blog Post	[Post Title] | ESBE Insights	[Excerpt - first 140 chars]
+7.2 Open Graph & Twitter Cards
+Defaults for all pages (can be overridden per page):
+•	og:site_name: Everest School of Business and Economics
+•	og:type: website (article for blog posts)
+•	og:image: [Page-specific featured image or default ESBE logo]
+•	twitter:card: summary_large_image
+7.3 Schema.org Markup
+Organization Schema (Sitewide)
+Type: Organization
+Include: name, url, logo, sameAs (social links), contactPoint, address
+Programme Pages: EducationalOccupationalProgram
+Fields: name, description, provider (Organization), educationalCredentialAwarded, timeToComplete, programPrerequisites, offers (tuition)
+Blog Posts: BlogPosting
+Fields: headline, author, datePublished, dateModified, image, articleBody
+7.4 Canonical & Internal Linking
+Canonical Guidelines:
+•	Self-referencing canonical on all pages
+•	No duplicate programme pages (one canonical URL per programme)
+Internal Linking Plan:
+•	Programme ↔ Related Programmes (within same Line)
+•	Programme ↔ Relevant Insights articles (via relatedTags)
+•	Line pages link to all programmes within the Line
+•	Insights ↔ Recommended programmes (manual curation)
+7.5 Sitemap.xml & Robots.txt
+sitemap.xml Inclusions:
+•	All public pages (Home, Programmes, Lines, Individual programmes, Insights, About, Contact, FAQs, Admissions)
+•	Priority: Home (1.0), Programmes Hub (0.9), Programme Pages (0.8), Other pages (0.5-0.7)
+•	Update frequency: daily for Insights, weekly for programmes
+robots.txt:
+Allow: All public pages
+Disallow: /dashboard/* (admin/marketing dashboard)
+Sitemap directive: https://esbe.edu/sitemap.xml
+ 
+8. Analytics Event Map
+GA4 + GTM event tracking for all conversion actions. All events include UTM parameters where available.
+Event Name	Trigger Location	Payload Parameters
+programme_apply_click	Programme page 'Apply Now' CTA	programmeId, programmeTitle, track, line, utm_source, utm_medium, utm_campaign
+brochure_open	'Download Brochure' button click	programmeId, programmeTitle, track, line
+brochure_submit_success	Brochure form submission success	programmeId, leadId, utm_source, utm_medium, utm_campaign, referrer
+brochure_download	PDF download triggered after form	programmeId, brochureUrl
+advisor_contact_click	'Speak to Advisor' CTA	programmeId, location (homepage/programme_page/etc)
+related_programme_click	Related programme card click	sourceProgrammeId, targetProgrammeId
+insight_read	Blog post opened	postId, postTitle, tags, utm_source, utm_medium
+faq_expand	FAQ accordion item expanded	faqQuestion, location (programme_page/faqs_page)
+track_select	Learning pathway card click (Home)	track (Executive/Microcredentials/Corporate)
+line_view	Line page viewed	lineId, lineName
+GA4 + GTM Setup Notes:
+•	All events push to dataLayer for GTM
+•	UTM parameters captured via JavaScript on page load and included in all event payloads
+•	Configure GA4 conversions for: brochure_submit_success, programme_apply_click
+ 
+9. Homepage Section Map
+Executive-grade homepage structure designed for immediate clarity and conversion.
+Section 1: Hero
+Purpose: Elite positioning with dual CTAs.
+•	Full-width hero image (aspirational executive imagery)
+•	Headline: 'Empowering MENA Leaders to Engineer Sustainable Economic Growth'
+•	Subheadline: 'UK Accredited | Regionally Tailored | Impact-Driven'
+•	Dual CTAs: [Apply Now] [Speak to Advisor]
+Section 2: Three Learning Pathways
+Purpose: Clear pathway differentiation.
+Three prominent cards (equal width, side-by-side):
+•	Card 1: UK Senior Executive Education
+  - Tagline: 'Lead Transformation at Scale'
+  - Show 4 Lines beneath: Transformation Leadership, Sustainability Transition, Healthcare, Financial Risk
+  - CTA: Explore Executive Education
+•	Card 2: UK Micro-Credentials
+  - Tagline: 'Skill Up, Stand Out'
+  - Brief: Agile programmes for rapid upskilling
+  - CTA: Explore Micro-Credentials
+•	Card 3: Corporate Development
+  - Tagline: 'Build Your Edge'
+  - Brief: Custom training solutions
+  - CTA: Request Consultation
+Section 3: Why Choose ESBE
+Purpose: Board-level value propositions.
+3-4 value cards:
+•	UK Accreditation with MENA Relevance
+•	Sustainability-First Curriculum
+•	Practitioner Faculty (MENA + Global)
+•	Measurable Impact (Career elevation, carbon savings, policy shifts)
+Section 4: Testimonials
+Purpose: Social proof from executives.
+Carousel of 3-5 testimonials with:
+•	Name, Title, Company, Headshot
+•	Quote (2-3 sentences)
+Section 5: Insights/Thought Leadership
+Purpose: LBS-inspired 'Think' positioning.
+Section title: 'Insights for MENA Transformation'
+Grid of 3 featured articles with:
+•	Featured image, title, excerpt, author, read time
+•	CTA: Read More
+Section 6: Final CTA Strip
+Purpose: Conversion reinforcement.
+Full-width band with:
+•	Headline: 'Ready to Lead MENA's Future?'
+•	Dual CTAs: [Apply Now] [Contact Us]
+ 
+10. Accessibility & Localization
+10.1 WCAG Compliance
+ESBE commits to WCAG 2.1 Level AA compliance for inclusive access.
+Key Requirements:
+•	Color Contrast: Minimum 4.5:1 for body text, 3:1 for large text
+•	Keyboard Navigation: All interactive elements accessible via keyboard, visible focus indicators
+•	Alt Text: All images include descriptive alt text
+•	Form Labels: All form inputs have associated labels
+•	Headings: Proper H1-H6 hierarchy for screen readers
+•	Skip Links: 'Skip to main content' link for keyboard users
+10.2 Arabic Localization (RTL Readiness)
+English-first with Arabic localization planned for future phases.
+Technical Preparation:
+•	RTL Stylesheet Hook: CSS includes `[dir='rtl']` selectors for mirrored layouts
+•	Navigation Mirroring: Primary and secondary nav reverse order in RTL
+•	Date/Number Formatting: Use locale-aware formatting libraries (e.g., Intl.DateTimeFormat)
+•	Content Management: All text content fields support Arabic Unicode
+•	URL Structure: Use /ar/ prefix for Arabic pages (e.g., /ar/programmes)
+ 
+11. Governance & Scalability
+11.1 Marketing Dashboard Responsibilities
+Back-office tool for marketing & admissions teams to manage content and leads.
+User Roles:
+•	Admin: Full access (manage all content, users, exports)
+•	Marketing: Manage programmes, brochures, insights; view leads; export data
+•	Admissions: View/manage application leads; export applications
+Dashboard Features:
+•	Programme Management (add/edit/archive programmes)
+•	Brochure Upload (replace PDFs)
+•	Lead View & Filtering (by programme, date, UTM)
+•	CSV Export (with all UTM parameters)
+•	Cohort Management (add/edit cohort dates)
+•	Insights Publishing (create/edit/publish blog posts)
+11.2 Content Lifecycle
+Programme Lifecycle:
+•	Add Programme: Marketing creates new programme, assigns track/line, uploads brochure
+•	Update Programme: Edit fields (tuition, modules, outcomes, etc.)
+•	Rotate Brochures: Replace PDF without changing URL slug
+•	Archive Programme: Set visible=false (remove from public site, retain data)
+Cohort Management:
+•	Add upcoming cohorts (startDate, endDate, location, deadline)
+•	Archive past cohorts (move to historical data)
+11.3 Future Scalability Areas
+Areas planned for future expansion (inspired by LBS structure):
+•	Alumni Section: Dedicated alumni hub with success stories, networking events, and career resources
+•	Corporate Partnerships: Expanded page showcasing partner organizations and case studies
+•	Newsroom: Press releases, media coverage, and event announcements
+•	Campuses: If physical locations expand, dedicated campus pages
+•	Research Hub: Faculty research publications, working papers, and policy briefs
+11.4 Performance & Technical Notes
+•	Image Optimization: All images WebP format with fallbacks, lazy loading
+•	CDN: Static assets (images, brochures) served via CDN
+•	Caching Strategy: Static pages cached, dynamic content (leads, cohorts) real-time
+•	Mobile-First: All pages responsive, optimized for mobile decision-makers
+ 
+Appendix A: Sample Programme Data
+Example of a fully populated Programme Detail page (dummy data for template demonstration).
+Certified Digital Transformation Strategist (CDTS)
+Track: Executive | Line: Transformation Leadership
+Quick Facts:
+•	Duration: 12 weeks
+•	Format: Hybrid (online modules + 1 week in Dubai)
+•	Location: Dubai, Remote
+•	Next Cohort: Jan 15, 2026 - Apr 10, 2026
+•	Tuition: USD 14,500
+•	Language: English (Arabic subtitles available)
+•	Credential: UK CPD Certified Certificate
+Overview:
+Equip yourself to lead digital transformation initiatives that drive sustainable competitive advantage across MENA's evolving markets. This programme combines strategic frameworks, emerging technology insights, and regional case studies to help C-suite executives navigate AI, blockchain, and digital ecosystems while ensuring alignment with ESG and governance priorities.
+Who Should Attend:
+•	Chief Digital Officers and CTOs
+•	C-suite executives overseeing digital strategy
+•	Heads of Innovation and Business Transformation
+Learning Outcomes:
+•	Design and execute organization-wide digital transformation roadmaps
+•	Evaluate AI, blockchain, and IoT technologies for strategic deployment
+•	Lead change management initiatives for digital adoption
+•	Balance innovation with ESG and ethical governance frameworks
+Curriculum Modules:
+Module 1: Digital Strategy Foundations - Assessing organizational readiness and defining transformation goals
+Module 2: Emerging Technologies - AI, ML, blockchain, and IoT for executive decision-making
+Module 3: Change Leadership - Managing stakeholder buy-in and cultural transformation
+Module 4: Digital Governance & ESG - Ensuring ethical, sustainable digital ecosystems
+--- End of Appendix ---
+ 
+Document Summary
+This Information Architecture specification provides the complete blueprint for ESBE's elite business school website. It encompasses all 49 programmes across three learning tracks, with LBS/Nexford-quality depth and conversion-focused design.
+Next Steps:
+•	Design System Creation (visual identity, typography, color palette)
+•	Wireframing & Prototyping (key page templates)
+•	Content Population (programme details, faculty bios, insights)
+•	Development (CMS setup, front-end build, dashboard)
+•	QA & Accessibility Testing
+•	Launch & Analytics Configuration
+Prepared for: Everest School of Business and Economics (ESBE)
+Version 1.0 | October 2025
